@@ -23,7 +23,7 @@ export default function SocialFloatingBar() {
     },
     {
       name: "YouTube",
-      url: "https://youtube.com",
+      url: "https://youtube.com/playlist?list=FLAuLpMj6M0AZ-8l8fqFVMHA&si=NA0tdtpFjzDAACFf",
       color: "hover:bg-[#FF0000]/10 hover:border-[#FF0000]/30",
       icon: (
         <svg viewBox="0 0 24 24" className="w-5 h-5 fill-[#FF0000]" xmlns="http://www.w3.org/2000/svg">
