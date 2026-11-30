@@ -30,6 +30,16 @@ export default function SocialFloatingBar() {
           <path d="M23.498 6.163a3.003 3.003 0 00-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.519 0-9.388.508a3.003 3.003 0 00-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 002.11 2.11c1.87.508 9.388.508 9.388.508s7.519 0 9.388-.508a3.003 3.003 0 002.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
         </svg>
       )
+    },
+    {
+      name: "回饋表單",
+      url: "https://docs.google.com/forms/d/e/1FAIpQLSdCU3o1PClymc6JbKmVQbMi-oQDmYrDqEP6aJP0RyP0GbE9hA/viewform",
+      color: "hover:bg-[#7248B9]/10 hover:border-[#7248B9]/30",
+      icon: (
+        <svg viewBox="0 0 24 24" className="w-5 h-5 fill-[#7248B9]" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V7l-5-5zm3 18H6V4h8v4h4v12zM8 12.5h8v1.5H8v-1.5zm0-3h8v1.5H8V9.5zm0 6h5v1.5H8v-1.5z" />
+        </svg>
+      )
     }
   ];
 
@@ -41,7 +51,7 @@ export default function SocialFloatingBar() {
       className="fixed left-4 sm:left-6 top-1/2 -translate-y-1/2 z-40 flex flex-col items-center gap-4 py-4 px-2.5 sm:px-3 bg-white/90 border border-ink/10 rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.08)] backdrop-blur-md"
     >
       <div className="text-[10px] tracking-[0.25em] font-sans text-ink/40 writing-vertical-rl mb-1 select-none">
-        社群分享
+        關注與回饋
       </div>
       <div className="w-4 h-[1px] bg-ink/15 mb-1"></div>
       {socialLinks.map((social, idx) => (
